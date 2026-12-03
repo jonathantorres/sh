@@ -1,0 +1,41 @@
+# Build artifacts
+*.o
+*.obj
+*.a
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.gch
+*.pch
+*.d
+sh
+
+# Debug / profiling output
+*.dSYM/
+*.gcda
+*.gcno
+*.gcov
+core
+core.*
+vgcore.*
+perf.data
+perf.data.old
+
+# Editor and IDE files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.kate-swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local environment files
+.env
+.env.*
+*.local
